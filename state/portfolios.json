@@ -3,15 +3,36 @@
     "Active Entry": {
       "ptype": "active",
       "starting_capital": 1600.0,
-      "cash": 1166.009488,
-      "holdings": [],
-      "pending_orders": [
+      "cash": 1018.549488,
+      "holdings": [
         {
           "symbol": "CROX",
-          "notional": 145.96,
+          "shares": 0.90456123,
+          "avg_cost": 161.360001,
+          "high_water": 163.399994
+        }
+      ],
+      "pending_orders": [
+        {
+          "symbol": "APA",
+          "notional": 145.29,
           "score": 75.0,
           "reason": "entry(score=75)",
-          "decided_date": "2026-11-30"
+          "decided_date": "2026-12-02"
+        },
+        {
+          "symbol": "CPAY",
+          "notional": 144.65,
+          "score": 71.3,
+          "reason": "entry(score=71)",
+          "decided_date": "2026-12-02"
+        },
+        {
+          "symbol": "GRMN",
+          "notional": 144.46,
+          "score": 70.8,
+          "reason": "entry(score=71)",
+          "decided_date": "2026-12-02"
         }
       ],
       "history": [
@@ -534,9 +555,14 @@
           "date": "2026-11-30",
           "total_value": 1166.01,
           "cash": 1166.01
+        },
+        {
+          "date": "2026-12-02",
+          "total_value": 1166.35,
+          "cash": 1018.55
         }
       ],
-      "last_decision_date": "2026-11-30",
+      "last_decision_date": "2026-12-02",
       "last_rebalance_date": null,
       "meta": {},
       "ledger": [
@@ -1694,9 +1720,20 @@
           "price": 276.880005,
           "cost": 1.5,
           "reason": "regime_risk_off_derisk"
+        },
+        {
+          "date": "2026-12-02",
+          "sleeve": "Active Entry",
+          "type": "buy",
+          "side": "buy",
+          "symbol": "CROX",
+          "shares": 0.90456123,
+          "price": 161.360001,
+          "cost": 1.5,
+          "reason": "entry(score=75) [T+1 open]"
         }
       ],
-      "updated_at": "2026-11-30T20:42:43Z"
+      "updated_at": "2026-12-02T20:38:28Z"
     },
     "Growth": {
       "ptype": "growth",
@@ -2326,6 +2363,11 @@
         {
           "date": "2026-11-30",
           "total_value": 834.93,
+          "cash": 386.4
+        },
+        {
+          "date": "2026-12-02",
+          "total_value": 837.23,
           "cash": 386.4
         }
       ],
@@ -3797,7 +3839,7 @@
           "reason": "Month-end rebalance"
         }
       ],
-      "updated_at": "2026-11-30T20:42:43Z"
+      "updated_at": "2026-12-02T20:38:28Z"
     },
     "Defensive": {
       "ptype": "defensive",
@@ -4421,6 +4463,11 @@
         {
           "date": "2026-11-30",
           "total_value": 943.81,
+          "cash": 552.57
+        },
+        {
+          "date": "2026-12-02",
+          "total_value": 961.47,
           "cash": 552.57
         }
       ],
@@ -5551,7 +5598,7 @@
           "reason": "Month-end rebalance"
         }
       ],
-      "updated_at": "2026-11-30T20:42:43Z"
+      "updated_at": "2026-12-02T20:38:28Z"
     },
     "Balanced": {
       "ptype": "balanced",
@@ -6187,6 +6234,11 @@
         {
           "date": "2026-11-30",
           "total_value": 809.14,
+          "cash": 370.21
+        },
+        {
+          "date": "2026-12-02",
+          "total_value": 816.65,
           "cash": 370.21
         }
       ],
@@ -7592,7 +7644,7 @@
           "reason": "Month-end rebalance"
         }
       ],
-      "updated_at": "2026-11-30T20:42:43Z"
+      "updated_at": "2026-12-02T20:38:28Z"
     },
     "Self-Learning (paper)": {
       "ptype": "self_learning",
@@ -8222,6 +8274,11 @@
         {
           "date": "2026-11-30",
           "total_value": 848.83,
+          "cash": 404.57
+        },
+        {
+          "date": "2026-12-02",
+          "total_value": 857.0,
           "cash": 404.57
         }
       ],
@@ -21109,7 +21166,7 @@
           "reason": "Paper rebuild (learned weights: fundamental:0.32, technical:0.20, news:0.11, insider:0.10)"
         }
       ],
-      "updated_at": "2026-11-30T20:42:44Z"
+      "updated_at": "2026-12-02T20:38:28Z"
     }
   }
 }
