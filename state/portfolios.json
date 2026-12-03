@@ -3,36 +3,41 @@
     "Active Entry": {
       "ptype": "active",
       "starting_capital": 1600.0,
-      "cash": 1018.549488,
+      "cash": 718.935809,
       "holdings": [
+        {
+          "symbol": "CPAY",
+          "shares": 0.31865445,
+          "avg_cost": 453.940002,
+          "high_water": 462.744995
+        },
         {
           "symbol": "CROX",
           "shares": 0.90456123,
           "avg_cost": 161.360001,
-          "high_water": 163.399994
+          "high_water": 165.029999
+        },
+        {
+          "symbol": "GRMN",
+          "shares": 0.50457564,
+          "avg_cost": 286.299988,
+          "high_water": 288.519989
         }
       ],
       "pending_orders": [
         {
-          "symbol": "APA",
-          "notional": 145.29,
-          "score": 75.0,
-          "reason": "entry(score=75)",
-          "decided_date": "2026-12-02"
+          "symbol": "AMG",
+          "notional": 122.42,
+          "score": 71.9,
+          "reason": "entry(score=72)",
+          "decided_date": "2026-12-03"
         },
         {
-          "symbol": "CPAY",
-          "notional": 144.65,
-          "score": 71.3,
-          "reason": "entry(score=71)",
-          "decided_date": "2026-12-02"
-        },
-        {
-          "symbol": "GRMN",
-          "notional": 144.46,
+          "symbol": "RGA",
+          "notional": 174.41,
           "score": 70.8,
           "reason": "entry(score=71)",
-          "decided_date": "2026-12-02"
+          "decided_date": "2026-12-03"
         }
       ],
       "history": [
@@ -560,9 +565,14 @@
           "date": "2026-12-02",
           "total_value": 1166.35,
           "cash": 1018.55
+        },
+        {
+          "date": "2026-12-03",
+          "total_value": 1161.25,
+          "cash": 718.94
         }
       ],
-      "last_decision_date": "2026-12-02",
+      "last_decision_date": "2026-12-03",
       "last_rebalance_date": null,
       "meta": {},
       "ledger": [
@@ -1731,9 +1741,53 @@
           "price": 161.360001,
           "cost": 1.5,
           "reason": "entry(score=75) [T+1 open]"
+        },
+        {
+          "date": "2026-12-03",
+          "sleeve": "Active Entry",
+          "type": "buy",
+          "side": "buy",
+          "symbol": "APA",
+          "shares": 3.08471348,
+          "price": 47.099998,
+          "cost": 1.5,
+          "reason": "entry(score=75) [T+1 open]"
+        },
+        {
+          "date": "2026-12-03",
+          "sleeve": "Active Entry",
+          "type": "buy",
+          "side": "buy",
+          "symbol": "CPAY",
+          "shares": 0.31865445,
+          "price": 453.940002,
+          "cost": 1.5,
+          "reason": "entry(score=71) [T+1 open]"
+        },
+        {
+          "date": "2026-12-03",
+          "sleeve": "Active Entry",
+          "type": "buy",
+          "side": "buy",
+          "symbol": "GRMN",
+          "shares": 0.50457564,
+          "price": 286.299988,
+          "cost": 1.5,
+          "reason": "entry(score=71) [T+1 open]"
+        },
+        {
+          "date": "2026-12-03",
+          "sleeve": "Active Entry",
+          "type": "sell",
+          "side": "sell",
+          "symbol": "APA",
+          "shares": 3.08471348,
+          "price": 45.639999,
+          "cost": 1.5,
+          "reason": "technical_breakdown(<50DMA)"
         }
       ],
-      "updated_at": "2026-12-02T20:38:28Z"
+      "updated_at": "2026-12-03T20:37:35Z"
     },
     "Growth": {
       "ptype": "growth",
@@ -2368,6 +2422,11 @@
         {
           "date": "2026-12-02",
           "total_value": 837.23,
+          "cash": 386.4
+        },
+        {
+          "date": "2026-12-03",
+          "total_value": 835.38,
           "cash": 386.4
         }
       ],
@@ -3839,7 +3898,7 @@
           "reason": "Month-end rebalance"
         }
       ],
-      "updated_at": "2026-12-02T20:38:28Z"
+      "updated_at": "2026-12-03T20:37:35Z"
     },
     "Defensive": {
       "ptype": "defensive",
@@ -4468,6 +4527,11 @@
         {
           "date": "2026-12-02",
           "total_value": 961.47,
+          "cash": 552.57
+        },
+        {
+          "date": "2026-12-03",
+          "total_value": 946.67,
           "cash": 552.57
         }
       ],
@@ -5598,7 +5662,7 @@
           "reason": "Month-end rebalance"
         }
       ],
-      "updated_at": "2026-12-02T20:38:28Z"
+      "updated_at": "2026-12-03T20:37:35Z"
     },
     "Balanced": {
       "ptype": "balanced",
@@ -6239,6 +6303,11 @@
         {
           "date": "2026-12-02",
           "total_value": 816.65,
+          "cash": 370.21
+        },
+        {
+          "date": "2026-12-03",
+          "total_value": 815.29,
           "cash": 370.21
         }
       ],
@@ -7644,7 +7713,7 @@
           "reason": "Month-end rebalance"
         }
       ],
-      "updated_at": "2026-12-02T20:38:28Z"
+      "updated_at": "2026-12-03T20:37:35Z"
     },
     "Self-Learning (paper)": {
       "ptype": "self_learning",
@@ -8279,6 +8348,11 @@
         {
           "date": "2026-12-02",
           "total_value": 857.0,
+          "cash": 404.57
+        },
+        {
+          "date": "2026-12-03",
+          "total_value": 857.21,
           "cash": 404.57
         }
       ],
@@ -21166,7 +21240,7 @@
           "reason": "Paper rebuild (learned weights: fundamental:0.32, technical:0.20, news:0.11, insider:0.10)"
         }
       ],
-      "updated_at": "2026-12-02T20:38:28Z"
+      "updated_at": "2026-12-03T20:37:35Z"
     }
   }
 }
