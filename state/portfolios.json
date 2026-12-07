@@ -3,16 +3,24 @@
     "Active Entry": {
       "ptype": "active",
       "starting_capital": 1600.0,
-      "cash": 1002.103301,
-      "holdings": [
+      "cash": 1149.147261,
+      "holdings": [],
+      "pending_orders": [
         {
-          "symbol": "CPAY",
-          "shares": 0.31865445,
-          "avg_cost": 453.940002,
-          "high_water": 462.744995
+          "symbol": "SEZL",
+          "notional": 111.94,
+          "score": 76.6,
+          "reason": "entry(score=77)",
+          "decided_date": "2026-12-07"
+        },
+        {
+          "symbol": "PTGX",
+          "notional": 114.9,
+          "score": 75.2,
+          "reason": "entry(score=75)",
+          "decided_date": "2026-12-07"
         }
       ],
-      "pending_orders": [],
       "history": [
         {
           "date": "2026-06-29",
@@ -548,9 +556,14 @@
           "date": "2026-12-04",
           "total_value": 1146.75,
           "cash": 1002.1
+        },
+        {
+          "date": "2026-12-07",
+          "total_value": 1149.15,
+          "cash": 1149.15
         }
       ],
-      "last_decision_date": "2026-12-04",
+      "last_decision_date": "2026-12-07",
       "last_rebalance_date": null,
       "meta": {},
       "ledger": [
@@ -1829,9 +1842,20 @@
           "price": 269.714996,
           "cost": 1.5,
           "reason": "regime_risk_off_derisk"
+        },
+        {
+          "date": "2026-12-07",
+          "sleeve": "Active Entry",
+          "type": "sell",
+          "side": "sell",
+          "symbol": "CPAY",
+          "shares": 0.31865445,
+          "price": 466.160004,
+          "cost": 1.5,
+          "reason": "regime_risk_off_derisk"
         }
       ],
-      "updated_at": "2026-12-04T20:37:20Z"
+      "updated_at": "2026-12-07T20:39:11Z"
     },
     "Growth": {
       "ptype": "growth",
@@ -2476,6 +2500,11 @@
         {
           "date": "2026-12-04",
           "total_value": 838.26,
+          "cash": 386.4
+        },
+        {
+          "date": "2026-12-07",
+          "total_value": 831.89,
           "cash": 386.4
         }
       ],
@@ -3947,7 +3976,7 @@
           "reason": "Month-end rebalance"
         }
       ],
-      "updated_at": "2026-12-04T20:37:20Z"
+      "updated_at": "2026-12-07T20:39:11Z"
     },
     "Defensive": {
       "ptype": "defensive",
@@ -4586,6 +4615,11 @@
         {
           "date": "2026-12-04",
           "total_value": 962.99,
+          "cash": 552.57
+        },
+        {
+          "date": "2026-12-07",
+          "total_value": 947.74,
           "cash": 552.57
         }
       ],
@@ -5716,7 +5750,7 @@
           "reason": "Month-end rebalance"
         }
       ],
-      "updated_at": "2026-12-04T20:37:20Z"
+      "updated_at": "2026-12-07T20:39:11Z"
     },
     "Balanced": {
       "ptype": "balanced",
@@ -6367,6 +6401,11 @@
         {
           "date": "2026-12-04",
           "total_value": 812.49,
+          "cash": 370.21
+        },
+        {
+          "date": "2026-12-07",
+          "total_value": 814.34,
           "cash": 370.21
         }
       ],
@@ -7772,7 +7811,7 @@
           "reason": "Month-end rebalance"
         }
       ],
-      "updated_at": "2026-12-04T20:37:20Z"
+      "updated_at": "2026-12-07T20:39:11Z"
     },
     "Self-Learning (paper)": {
       "ptype": "self_learning",
@@ -8417,6 +8456,11 @@
         {
           "date": "2026-12-04",
           "total_value": 852.96,
+          "cash": 404.57
+        },
+        {
+          "date": "2026-12-07",
+          "total_value": 858.36,
           "cash": 404.57
         }
       ],
@@ -21304,7 +21348,7 @@
           "reason": "Paper rebuild (learned weights: fundamental:0.32, technical:0.20, news:0.11, insider:0.10)"
         }
       ],
-      "updated_at": "2026-12-04T20:37:20Z"
+      "updated_at": "2026-12-07T20:39:11Z"
     }
   }
 }
