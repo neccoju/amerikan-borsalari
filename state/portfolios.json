@@ -3,22 +3,15 @@
     "Active Entry": {
       "ptype": "active",
       "starting_capital": 1600.0,
-      "cash": 1149.147261,
+      "cash": 1135.223484,
       "holdings": [],
       "pending_orders": [
         {
-          "symbol": "SEZL",
-          "notional": 111.94,
-          "score": 76.6,
-          "reason": "entry(score=77)",
-          "decided_date": "2026-12-07"
-        },
-        {
           "symbol": "PTGX",
-          "notional": 114.9,
-          "score": 75.2,
-          "reason": "entry(score=75)",
-          "decided_date": "2026-12-07"
+          "notional": 105.75,
+          "score": 73.8,
+          "reason": "entry(score=74)",
+          "decided_date": "2026-12-08"
         }
       ],
       "history": [
@@ -561,9 +554,14 @@
           "date": "2026-12-07",
           "total_value": 1149.15,
           "cash": 1149.15
+        },
+        {
+          "date": "2026-12-08",
+          "total_value": 1135.22,
+          "cash": 1135.22
         }
       ],
-      "last_decision_date": "2026-12-07",
+      "last_decision_date": "2026-12-08",
       "last_rebalance_date": null,
       "meta": {},
       "ledger": [
@@ -1853,9 +1851,53 @@
           "price": 466.160004,
           "cost": 1.5,
           "reason": "regime_risk_off_derisk"
+        },
+        {
+          "date": "2026-12-08",
+          "sleeve": "Active Entry",
+          "type": "buy",
+          "side": "buy",
+          "symbol": "SEZL",
+          "shares": 0.71449544,
+          "price": 156.669998,
+          "cost": 1.5,
+          "reason": "entry(score=77) [T+1 open]"
+        },
+        {
+          "date": "2026-12-08",
+          "sleeve": "Active Entry",
+          "type": "buy",
+          "side": "buy",
+          "symbol": "PTGX",
+          "shares": 0.78478244,
+          "price": 146.410004,
+          "cost": 1.5,
+          "reason": "entry(score=75) [T+1 open]"
+        },
+        {
+          "date": "2026-12-08",
+          "sleeve": "Active Entry",
+          "type": "sell",
+          "side": "sell",
+          "symbol": "SEZL",
+          "shares": 0.71449544,
+          "price": 147.925003,
+          "cost": 1.5,
+          "reason": "regime_risk_off_derisk"
+        },
+        {
+          "date": "2026-12-08",
+          "sleeve": "Active Entry",
+          "type": "sell",
+          "side": "sell",
+          "symbol": "PTGX",
+          "shares": 0.78478244,
+          "price": 144.274994,
+          "cost": 1.5,
+          "reason": "regime_risk_off_derisk"
         }
       ],
-      "updated_at": "2026-12-07T20:39:11Z"
+      "updated_at": "2026-12-08T20:41:15Z"
     },
     "Growth": {
       "ptype": "growth",
@@ -2505,6 +2547,11 @@
         {
           "date": "2026-12-07",
           "total_value": 831.89,
+          "cash": 386.4
+        },
+        {
+          "date": "2026-12-08",
+          "total_value": 837.68,
           "cash": 386.4
         }
       ],
@@ -3976,7 +4023,7 @@
           "reason": "Month-end rebalance"
         }
       ],
-      "updated_at": "2026-12-07T20:39:11Z"
+      "updated_at": "2026-12-08T20:41:15Z"
     },
     "Defensive": {
       "ptype": "defensive",
@@ -4620,6 +4667,11 @@
         {
           "date": "2026-12-07",
           "total_value": 947.74,
+          "cash": 552.57
+        },
+        {
+          "date": "2026-12-08",
+          "total_value": 967.44,
           "cash": 552.57
         }
       ],
@@ -5750,7 +5802,7 @@
           "reason": "Month-end rebalance"
         }
       ],
-      "updated_at": "2026-12-07T20:39:11Z"
+      "updated_at": "2026-12-08T20:41:15Z"
     },
     "Balanced": {
       "ptype": "balanced",
@@ -6406,6 +6458,11 @@
         {
           "date": "2026-12-07",
           "total_value": 814.34,
+          "cash": 370.21
+        },
+        {
+          "date": "2026-12-08",
+          "total_value": 819.93,
           "cash": 370.21
         }
       ],
@@ -7811,7 +7868,7 @@
           "reason": "Month-end rebalance"
         }
       ],
-      "updated_at": "2026-12-07T20:39:11Z"
+      "updated_at": "2026-12-08T20:41:15Z"
     },
     "Self-Learning (paper)": {
       "ptype": "self_learning",
@@ -8461,6 +8518,11 @@
         {
           "date": "2026-12-07",
           "total_value": 858.36,
+          "cash": 404.57
+        },
+        {
+          "date": "2026-12-08",
+          "total_value": 865.84,
           "cash": 404.57
         }
       ],
@@ -21348,7 +21410,7 @@
           "reason": "Paper rebuild (learned weights: fundamental:0.32, technical:0.20, news:0.11, insider:0.10)"
         }
       ],
-      "updated_at": "2026-12-07T20:39:11Z"
+      "updated_at": "2026-12-08T20:41:15Z"
     }
   }
 }
