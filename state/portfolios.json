@@ -3,22 +3,15 @@
     "Active Entry": {
       "ptype": "active",
       "starting_capital": 1600.0,
-      "cash": 1135.223484,
+      "cash": 1127.868681,
       "holdings": [],
       "pending_orders": [
         {
           "symbol": "SPG",
-          "notional": 170.28,
-          "score": 71.6,
-          "reason": "entry(score=72)",
-          "decided_date": "2026-12-09"
-        },
-        {
-          "symbol": "RXO",
-          "notional": 113.52,
-          "score": 71.2,
-          "reason": "entry(score=71)",
-          "decided_date": "2026-12-09"
+          "notional": 169.63,
+          "score": 74.6,
+          "reason": "entry(score=75)",
+          "decided_date": "2026-12-10"
         }
       ],
       "history": [
@@ -571,9 +564,14 @@
           "date": "2026-12-09",
           "total_value": 1135.22,
           "cash": 1135.22
+        },
+        {
+          "date": "2026-12-10",
+          "total_value": 1127.87,
+          "cash": 1127.87
         }
       ],
-      "last_decision_date": "2026-12-09",
+      "last_decision_date": "2026-12-10",
       "last_rebalance_date": null,
       "meta": {},
       "ledger": [
@@ -1907,9 +1905,53 @@
           "price": 144.274994,
           "cost": 1.5,
           "reason": "regime_risk_off_derisk"
+        },
+        {
+          "date": "2026-12-10",
+          "sleeve": "Active Entry",
+          "type": "buy",
+          "side": "buy",
+          "symbol": "SPG",
+          "shares": 0.74573006,
+          "price": 228.339996,
+          "cost": 1.5,
+          "reason": "entry(score=72) [T+1 open]"
+        },
+        {
+          "date": "2026-12-10",
+          "sleeve": "Active Entry",
+          "type": "buy",
+          "side": "buy",
+          "symbol": "RXO",
+          "shares": 3.86648493,
+          "price": 29.360001,
+          "cost": 1.5,
+          "reason": "entry(score=71) [T+1 open]"
+        },
+        {
+          "date": "2026-12-10",
+          "sleeve": "Active Entry",
+          "type": "sell",
+          "side": "sell",
+          "symbol": "SPG",
+          "shares": 0.74573006,
+          "price": 227.975006,
+          "cost": 1.5,
+          "reason": "regime_risk_off_derisk"
+        },
+        {
+          "date": "2026-12-10",
+          "sleeve": "Active Entry",
+          "type": "sell",
+          "side": "sell",
+          "symbol": "RXO",
+          "shares": 3.86648493,
+          "price": 29.08,
+          "cost": 1.5,
+          "reason": "regime_risk_off_derisk"
         }
       ],
-      "updated_at": "2026-12-09T20:40:57Z"
+      "updated_at": "2026-12-10T20:39:42Z"
     },
     "Growth": {
       "ptype": "growth",
@@ -2569,6 +2611,11 @@
         {
           "date": "2026-12-09",
           "total_value": 823.36,
+          "cash": 386.4
+        },
+        {
+          "date": "2026-12-10",
+          "total_value": 829.88,
           "cash": 386.4
         }
       ],
@@ -4040,7 +4087,7 @@
           "reason": "Month-end rebalance"
         }
       ],
-      "updated_at": "2026-12-09T20:40:57Z"
+      "updated_at": "2026-12-10T20:39:42Z"
     },
     "Defensive": {
       "ptype": "defensive",
@@ -4694,6 +4741,11 @@
         {
           "date": "2026-12-09",
           "total_value": 958.03,
+          "cash": 552.57
+        },
+        {
+          "date": "2026-12-10",
+          "total_value": 946.39,
           "cash": 552.57
         }
       ],
@@ -5824,7 +5876,7 @@
           "reason": "Month-end rebalance"
         }
       ],
-      "updated_at": "2026-12-09T20:40:57Z"
+      "updated_at": "2026-12-10T20:39:42Z"
     },
     "Balanced": {
       "ptype": "balanced",
@@ -6490,6 +6542,11 @@
         {
           "date": "2026-12-09",
           "total_value": 799.04,
+          "cash": 370.21
+        },
+        {
+          "date": "2026-12-10",
+          "total_value": 806.52,
           "cash": 370.21
         }
       ],
@@ -7895,7 +7952,7 @@
           "reason": "Month-end rebalance"
         }
       ],
-      "updated_at": "2026-12-09T20:40:57Z"
+      "updated_at": "2026-12-10T20:39:42Z"
     },
     "Self-Learning (paper)": {
       "ptype": "self_learning",
@@ -8555,6 +8612,11 @@
         {
           "date": "2026-12-09",
           "total_value": 839.74,
+          "cash": 404.57
+        },
+        {
+          "date": "2026-12-10",
+          "total_value": 848.44,
           "cash": 404.57
         }
       ],
@@ -21442,7 +21504,7 @@
           "reason": "Paper rebuild (learned weights: fundamental:0.32, technical:0.20, news:0.11, insider:0.10)"
         }
       ],
-      "updated_at": "2026-12-09T20:40:57Z"
+      "updated_at": "2026-12-10T20:39:42Z"
     }
   }
 }
