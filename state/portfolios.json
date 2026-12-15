@@ -3,22 +3,15 @@
     "Active Entry": {
       "ptype": "active",
       "starting_capital": 1600.0,
-      "cash": 1122.559859,
+      "cash": 1106.588407,
       "holdings": [],
       "pending_orders": [
         {
-          "symbol": "SEZL",
-          "notional": 81.26,
-          "score": 75.9,
-          "reason": "entry(score=76)",
-          "decided_date": "2026-12-14"
-        },
-        {
-          "symbol": "CROX",
-          "notional": 150.21,
-          "score": 72.9,
-          "reason": "entry(score=73)",
-          "decided_date": "2026-12-14"
+          "symbol": "THC",
+          "notional": 144.66,
+          "score": 70.8,
+          "reason": "entry(score=71)",
+          "decided_date": "2026-12-15"
         }
       ],
       "history": [
@@ -586,9 +579,14 @@
           "date": "2026-12-14",
           "total_value": 1122.56,
           "cash": 1122.56
+        },
+        {
+          "date": "2026-12-15",
+          "total_value": 1106.59,
+          "cash": 1106.59
         }
       ],
-      "last_decision_date": "2026-12-14",
+      "last_decision_date": "2026-12-15",
       "last_rebalance_date": null,
       "meta": {},
       "ledger": [
@@ -2010,9 +2008,53 @@
           "price": 227.389999,
           "cost": 1.5,
           "reason": "regime_risk_off_derisk"
+        },
+        {
+          "date": "2026-12-15",
+          "sleeve": "Active Entry",
+          "type": "buy",
+          "side": "buy",
+          "symbol": "SEZL",
+          "shares": 0.53253819,
+          "price": 152.589996,
+          "cost": 1.5,
+          "reason": "entry(score=76) [T+1 open]"
+        },
+        {
+          "date": "2026-12-15",
+          "sleeve": "Active Entry",
+          "type": "buy",
+          "side": "buy",
+          "symbol": "CROX",
+          "shares": 1.02190621,
+          "price": 146.990005,
+          "cost": 1.5,
+          "reason": "entry(score=73) [T+1 open]"
+        },
+        {
+          "date": "2026-12-15",
+          "sleeve": "Active Entry",
+          "type": "sell",
+          "side": "sell",
+          "symbol": "SEZL",
+          "shares": 0.53253819,
+          "price": 141.809998,
+          "cost": 1.5,
+          "reason": "regime_risk_off_derisk"
+        },
+        {
+          "date": "2026-12-15",
+          "sleeve": "Active Entry",
+          "type": "sell",
+          "side": "sell",
+          "symbol": "CROX",
+          "shares": 1.02190621,
+          "price": 142.850006,
+          "cost": 1.5,
+          "reason": "regime_risk_off_derisk"
         }
       ],
-      "updated_at": "2026-12-14T20:39:06Z"
+      "updated_at": "2026-12-15T20:39:34Z"
     },
     "Growth": {
       "ptype": "growth",
@@ -2687,6 +2729,11 @@
         {
           "date": "2026-12-14",
           "total_value": 820.6,
+          "cash": 386.4
+        },
+        {
+          "date": "2026-12-15",
+          "total_value": 806.24,
           "cash": 386.4
         }
       ],
@@ -4158,7 +4205,7 @@
           "reason": "Month-end rebalance"
         }
       ],
-      "updated_at": "2026-12-14T20:39:05Z"
+      "updated_at": "2026-12-15T20:39:34Z"
     },
     "Defensive": {
       "ptype": "defensive",
@@ -4827,6 +4874,11 @@
         {
           "date": "2026-12-14",
           "total_value": 941.23,
+          "cash": 552.57
+        },
+        {
+          "date": "2026-12-15",
+          "total_value": 934.5,
           "cash": 552.57
         }
       ],
@@ -5957,7 +6009,7 @@
           "reason": "Month-end rebalance"
         }
       ],
-      "updated_at": "2026-12-14T20:39:05Z"
+      "updated_at": "2026-12-15T20:39:34Z"
     },
     "Balanced": {
       "ptype": "balanced",
@@ -6638,6 +6690,11 @@
         {
           "date": "2026-12-14",
           "total_value": 798.61,
+          "cash": 370.21
+        },
+        {
+          "date": "2026-12-15",
+          "total_value": 788.71,
           "cash": 370.21
         }
       ],
@@ -8043,7 +8100,7 @@
           "reason": "Month-end rebalance"
         }
       ],
-      "updated_at": "2026-12-14T20:39:05Z"
+      "updated_at": "2026-12-15T20:39:34Z"
     },
     "Self-Learning (paper)": {
       "ptype": "self_learning",
@@ -8718,6 +8775,11 @@
         {
           "date": "2026-12-14",
           "total_value": 840.01,
+          "cash": 404.57
+        },
+        {
+          "date": "2026-12-15",
+          "total_value": 835.47,
           "cash": 404.57
         }
       ],
@@ -21605,7 +21667,7 @@
           "reason": "Paper rebuild (learned weights: fundamental:0.32, technical:0.20, news:0.11, insider:0.10)"
         }
       ],
-      "updated_at": "2026-12-14T20:39:06Z"
+      "updated_at": "2026-12-15T20:39:34Z"
     }
   }
 }
