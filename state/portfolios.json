@@ -3,15 +3,15 @@
     "Active Entry": {
       "ptype": "active",
       "starting_capital": 1600.0,
-      "cash": 1106.588407,
+      "cash": 1108.819692,
       "holdings": [],
       "pending_orders": [
         {
-          "symbol": "THC",
-          "notional": 144.66,
-          "score": 70.8,
-          "reason": "entry(score=71)",
-          "decided_date": "2026-12-15"
+          "symbol": "EXEL",
+          "notional": 166.55,
+          "score": 72.0,
+          "reason": "entry(score=72)",
+          "decided_date": "2026-12-16"
         }
       ],
       "history": [
@@ -584,9 +584,14 @@
           "date": "2026-12-15",
           "total_value": 1106.59,
           "cash": 1106.59
+        },
+        {
+          "date": "2026-12-16",
+          "total_value": 1108.82,
+          "cash": 1108.82
         }
       ],
-      "last_decision_date": "2026-12-15",
+      "last_decision_date": "2026-12-16",
       "last_rebalance_date": null,
       "meta": {},
       "ledger": [
@@ -2052,9 +2057,31 @@
           "price": 142.850006,
           "cost": 1.5,
           "reason": "regime_risk_off_derisk"
+        },
+        {
+          "date": "2026-12-16",
+          "sleeve": "Active Entry",
+          "type": "buy",
+          "side": "buy",
+          "symbol": "THC",
+          "shares": 0.51743748,
+          "price": 279.570007,
+          "cost": 1.5,
+          "reason": "entry(score=71) [T+1 open]"
+        },
+        {
+          "date": "2026-12-16",
+          "sleeve": "Active Entry",
+          "type": "sell",
+          "side": "sell",
+          "symbol": "THC",
+          "shares": 0.51743748,
+          "price": 289.679993,
+          "cost": 1.5,
+          "reason": "regime_risk_off_derisk"
         }
       ],
-      "updated_at": "2026-12-15T20:39:34Z"
+      "updated_at": "2026-12-16T20:37:43Z"
     },
     "Growth": {
       "ptype": "growth",
@@ -2734,6 +2761,11 @@
         {
           "date": "2026-12-15",
           "total_value": 806.24,
+          "cash": 386.4
+        },
+        {
+          "date": "2026-12-16",
+          "total_value": 812.2,
           "cash": 386.4
         }
       ],
@@ -4205,7 +4237,7 @@
           "reason": "Month-end rebalance"
         }
       ],
-      "updated_at": "2026-12-15T20:39:34Z"
+      "updated_at": "2026-12-16T20:37:43Z"
     },
     "Defensive": {
       "ptype": "defensive",
@@ -4879,6 +4911,11 @@
         {
           "date": "2026-12-15",
           "total_value": 934.5,
+          "cash": 552.57
+        },
+        {
+          "date": "2026-12-16",
+          "total_value": 936.22,
           "cash": 552.57
         }
       ],
@@ -6009,7 +6046,7 @@
           "reason": "Month-end rebalance"
         }
       ],
-      "updated_at": "2026-12-15T20:39:34Z"
+      "updated_at": "2026-12-16T20:37:43Z"
     },
     "Balanced": {
       "ptype": "balanced",
@@ -6695,6 +6732,11 @@
         {
           "date": "2026-12-15",
           "total_value": 788.71,
+          "cash": 370.21
+        },
+        {
+          "date": "2026-12-16",
+          "total_value": 794.52,
           "cash": 370.21
         }
       ],
@@ -8100,7 +8142,7 @@
           "reason": "Month-end rebalance"
         }
       ],
-      "updated_at": "2026-12-15T20:39:34Z"
+      "updated_at": "2026-12-16T20:37:43Z"
     },
     "Self-Learning (paper)": {
       "ptype": "self_learning",
@@ -8780,6 +8822,11 @@
         {
           "date": "2026-12-15",
           "total_value": 835.47,
+          "cash": 404.57
+        },
+        {
+          "date": "2026-12-16",
+          "total_value": 833.33,
           "cash": 404.57
         }
       ],
@@ -21667,7 +21714,7 @@
           "reason": "Paper rebuild (learned weights: fundamental:0.32, technical:0.20, news:0.11, insider:0.10)"
         }
       ],
-      "updated_at": "2026-12-15T20:39:34Z"
+      "updated_at": "2026-12-16T20:37:43Z"
     }
   }
 }
