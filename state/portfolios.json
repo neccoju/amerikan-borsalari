@@ -3,15 +3,22 @@
     "Active Entry": {
       "ptype": "active",
       "starting_capital": 1600.0,
-      "cash": 1108.819692,
+      "cash": 1106.701818,
       "holdings": [],
       "pending_orders": [
         {
-          "symbol": "EXEL",
-          "notional": 166.55,
-          "score": 72.0,
-          "reason": "entry(score=72)",
-          "decided_date": "2026-12-16"
+          "symbol": "RELY",
+          "notional": 96.72,
+          "score": 73.1,
+          "reason": "entry(score=73)",
+          "decided_date": "2026-12-17"
+        },
+        {
+          "symbol": "CPAY",
+          "notional": 149.98,
+          "score": 70.6,
+          "reason": "entry(score=71)",
+          "decided_date": "2026-12-17"
         }
       ],
       "history": [
@@ -589,9 +596,14 @@
           "date": "2026-12-16",
           "total_value": 1108.82,
           "cash": 1108.82
+        },
+        {
+          "date": "2026-12-17",
+          "total_value": 1106.7,
+          "cash": 1106.7
         }
       ],
-      "last_decision_date": "2026-12-16",
+      "last_decision_date": "2026-12-17",
       "last_rebalance_date": null,
       "meta": {},
       "ledger": [
@@ -2079,9 +2091,31 @@
           "price": 289.679993,
           "cost": 1.5,
           "reason": "regime_risk_off_derisk"
+        },
+        {
+          "date": "2026-12-17",
+          "sleeve": "Active Entry",
+          "type": "buy",
+          "side": "buy",
+          "symbol": "EXEL",
+          "shares": 2.4503457,
+          "price": 67.970001,
+          "cost": 1.5,
+          "reason": "entry(score=72) [T+1 open]"
+        },
+        {
+          "date": "2026-12-17",
+          "sleeve": "Active Entry",
+          "type": "sell",
+          "side": "sell",
+          "symbol": "EXEL",
+          "shares": 2.4503457,
+          "price": 68.330002,
+          "cost": 1.5,
+          "reason": "regime_risk_off_derisk"
         }
       ],
-      "updated_at": "2026-12-16T20:37:43Z"
+      "updated_at": "2026-12-17T20:40:30Z"
     },
     "Growth": {
       "ptype": "growth",
@@ -2766,6 +2800,11 @@
         {
           "date": "2026-12-16",
           "total_value": 812.2,
+          "cash": 386.4
+        },
+        {
+          "date": "2026-12-17",
+          "total_value": 809.14,
           "cash": 386.4
         }
       ],
@@ -4237,7 +4276,7 @@
           "reason": "Month-end rebalance"
         }
       ],
-      "updated_at": "2026-12-16T20:37:43Z"
+      "updated_at": "2026-12-17T20:40:30Z"
     },
     "Defensive": {
       "ptype": "defensive",
@@ -4916,6 +4955,11 @@
         {
           "date": "2026-12-16",
           "total_value": 936.22,
+          "cash": 552.57
+        },
+        {
+          "date": "2026-12-17",
+          "total_value": 932.79,
           "cash": 552.57
         }
       ],
@@ -6046,7 +6090,7 @@
           "reason": "Month-end rebalance"
         }
       ],
-      "updated_at": "2026-12-16T20:37:43Z"
+      "updated_at": "2026-12-17T20:40:30Z"
     },
     "Balanced": {
       "ptype": "balanced",
@@ -6737,6 +6781,11 @@
         {
           "date": "2026-12-16",
           "total_value": 794.52,
+          "cash": 370.21
+        },
+        {
+          "date": "2026-12-17",
+          "total_value": 796.27,
           "cash": 370.21
         }
       ],
@@ -8142,7 +8191,7 @@
           "reason": "Month-end rebalance"
         }
       ],
-      "updated_at": "2026-12-16T20:37:43Z"
+      "updated_at": "2026-12-17T20:40:30Z"
     },
     "Self-Learning (paper)": {
       "ptype": "self_learning",
@@ -8827,6 +8876,11 @@
         {
           "date": "2026-12-16",
           "total_value": 833.33,
+          "cash": 404.57
+        },
+        {
+          "date": "2026-12-17",
+          "total_value": 834.66,
           "cash": 404.57
         }
       ],
@@ -21714,7 +21768,7 @@
           "reason": "Paper rebuild (learned weights: fundamental:0.32, technical:0.20, news:0.11, insider:0.10)"
         }
       ],
-      "updated_at": "2026-12-16T20:37:43Z"
+      "updated_at": "2026-12-17T20:40:30Z"
     }
   }
 }
