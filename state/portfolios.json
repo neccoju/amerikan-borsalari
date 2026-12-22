@@ -3,22 +3,22 @@
     "Active Entry": {
       "ptype": "active",
       "starting_capital": 1600.0,
-      "cash": 1106.701818,
+      "cash": 1103.930664,
       "holdings": [],
       "pending_orders": [
         {
-          "symbol": "RELY",
-          "notional": 96.72,
-          "score": 73.1,
-          "reason": "entry(score=73)",
-          "decided_date": "2026-12-17"
+          "symbol": "NUE",
+          "notional": 111.61,
+          "score": 71.8,
+          "reason": "entry(score=72)",
+          "decided_date": "2026-12-22"
         },
         {
-          "symbol": "CPAY",
-          "notional": 149.98,
-          "score": 70.6,
+          "symbol": "TRGP",
+          "notional": 140.93,
+          "score": 71.0,
           "reason": "entry(score=71)",
-          "decided_date": "2026-12-17"
+          "decided_date": "2026-12-22"
         }
       ],
       "history": [
@@ -601,9 +601,14 @@
           "date": "2026-12-17",
           "total_value": 1106.7,
           "cash": 1106.7
+        },
+        {
+          "date": "2026-12-22",
+          "total_value": 1103.93,
+          "cash": 1103.93
         }
       ],
-      "last_decision_date": "2026-12-17",
+      "last_decision_date": "2026-12-22",
       "last_rebalance_date": null,
       "meta": {},
       "ledger": [
@@ -2113,9 +2118,31 @@
           "price": 68.330002,
           "cost": 1.5,
           "reason": "regime_risk_off_derisk"
+        },
+        {
+          "date": "2026-12-22",
+          "sleeve": "Active Entry",
+          "type": "buy",
+          "side": "buy",
+          "symbol": "CPAY",
+          "shares": 0.32459691,
+          "price": 462.049988,
+          "cost": 1.5,
+          "reason": "entry(score=71) [T+1 open]"
+        },
+        {
+          "date": "2026-12-22",
+          "sleeve": "Active Entry",
+          "type": "sell",
+          "side": "sell",
+          "symbol": "CPAY",
+          "shares": 0.32459691,
+          "price": 462.755005,
+          "cost": 1.5,
+          "reason": "regime_risk_off_derisk"
         }
       ],
-      "updated_at": "2026-12-17T20:40:30Z"
+      "updated_at": "2026-12-22T20:40:29Z"
     },
     "Growth": {
       "ptype": "growth",
@@ -2805,6 +2832,11 @@
         {
           "date": "2026-12-17",
           "total_value": 809.14,
+          "cash": 386.4
+        },
+        {
+          "date": "2026-12-22",
+          "total_value": 815.02,
           "cash": 386.4
         }
       ],
@@ -4276,7 +4308,7 @@
           "reason": "Month-end rebalance"
         }
       ],
-      "updated_at": "2026-12-17T20:40:30Z"
+      "updated_at": "2026-12-22T20:40:29Z"
     },
     "Defensive": {
       "ptype": "defensive",
@@ -4960,6 +4992,11 @@
         {
           "date": "2026-12-17",
           "total_value": 932.79,
+          "cash": 552.57
+        },
+        {
+          "date": "2026-12-22",
+          "total_value": 939.49,
           "cash": 552.57
         }
       ],
@@ -6090,7 +6127,7 @@
           "reason": "Month-end rebalance"
         }
       ],
-      "updated_at": "2026-12-17T20:40:30Z"
+      "updated_at": "2026-12-22T20:40:29Z"
     },
     "Balanced": {
       "ptype": "balanced",
@@ -6786,6 +6823,11 @@
         {
           "date": "2026-12-17",
           "total_value": 796.27,
+          "cash": 370.21
+        },
+        {
+          "date": "2026-12-22",
+          "total_value": 795.92,
           "cash": 370.21
         }
       ],
@@ -8191,7 +8233,7 @@
           "reason": "Month-end rebalance"
         }
       ],
-      "updated_at": "2026-12-17T20:40:30Z"
+      "updated_at": "2026-12-22T20:40:29Z"
     },
     "Self-Learning (paper)": {
       "ptype": "self_learning",
@@ -8881,6 +8923,11 @@
         {
           "date": "2026-12-17",
           "total_value": 834.66,
+          "cash": 404.57
+        },
+        {
+          "date": "2026-12-22",
+          "total_value": 834.76,
           "cash": 404.57
         }
       ],
@@ -21768,7 +21815,7 @@
           "reason": "Paper rebuild (learned weights: fundamental:0.32, technical:0.20, news:0.11, insider:0.10)"
         }
       ],
-      "updated_at": "2026-12-17T20:40:30Z"
+      "updated_at": "2026-12-22T20:40:29Z"
     }
   }
 }
