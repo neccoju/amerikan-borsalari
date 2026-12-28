@@ -3,36 +3,47 @@
     "Active Entry": {
       "ptype": "active",
       "starting_capital": 1600.0,
-      "cash": 990.081529,
+      "cash": 637.621529,
       "holdings": [
         {
           "symbol": "NUE",
           "shares": 0.3982859,
           "avg_cost": 274.200012,
-          "high_water": 275.76001
+          "high_water": 277.649994
+        },
+        {
+          "symbol": "PLTR",
+          "shares": 0.50474616,
+          "avg_cost": 205.429993,
+          "high_water": 207.029999
+        },
+        {
+          "symbol": "PTGX",
+          "shares": 0.73999734,
+          "avg_cost": 151.960007,
+          "high_water": 151.960007
+        },
+        {
+          "symbol": "RELY",
+          "shares": 4.81270547,
+          "avg_cost": 27.389999,
+          "high_water": 27.389999
         }
       ],
       "pending_orders": [
         {
-          "symbol": "RELY",
-          "notional": 131.82,
-          "score": 76.3,
-          "reason": "entry(score=76)",
-          "decided_date": "2026-12-24"
+          "symbol": "ANF",
+          "notional": 111.53,
+          "score": 72.3,
+          "reason": "entry(score=72)",
+          "decided_date": "2026-12-28"
         },
         {
-          "symbol": "PTGX",
-          "notional": 112.45,
-          "score": 74.9,
-          "reason": "entry(score=75)",
-          "decided_date": "2026-12-24"
-        },
-        {
-          "symbol": "PLTR",
-          "notional": 103.69,
-          "score": 71.0,
-          "reason": "entry(score=71)",
-          "decided_date": "2026-12-24"
+          "symbol": "TRGP",
+          "notional": 140.22,
+          "score": 70.5,
+          "reason": "entry(score=70)",
+          "decided_date": "2026-12-28"
         }
       ],
       "history": [
@@ -630,9 +641,14 @@
           "date": "2026-12-24",
           "total_value": 1099.91,
           "cash": 990.08
+        },
+        {
+          "date": "2026-12-28",
+          "total_value": 1094.4,
+          "cash": 637.62
         }
       ],
-      "last_decision_date": "2026-12-24",
+      "last_decision_date": "2026-12-28",
       "last_rebalance_date": null,
       "meta": {},
       "ledger": [
@@ -2219,9 +2235,42 @@
           "price": 274.200012,
           "cost": 1.5,
           "reason": "entry(score=71) [T+1 open]"
+        },
+        {
+          "date": "2026-12-28",
+          "sleeve": "Active Entry",
+          "type": "buy",
+          "side": "buy",
+          "symbol": "RELY",
+          "shares": 4.81270547,
+          "price": 27.389999,
+          "cost": 1.5,
+          "reason": "entry(score=76) [T+1 open]"
+        },
+        {
+          "date": "2026-12-28",
+          "sleeve": "Active Entry",
+          "type": "buy",
+          "side": "buy",
+          "symbol": "PTGX",
+          "shares": 0.73999734,
+          "price": 151.960007,
+          "cost": 1.5,
+          "reason": "entry(score=75) [T+1 open]"
+        },
+        {
+          "date": "2026-12-28",
+          "sleeve": "Active Entry",
+          "type": "buy",
+          "side": "buy",
+          "symbol": "PLTR",
+          "shares": 0.50474616,
+          "price": 205.429993,
+          "cost": 1.5,
+          "reason": "entry(score=71) [T+1 open]"
         }
       ],
-      "updated_at": "2026-12-24T20:39:43Z"
+      "updated_at": "2026-12-28T20:36:24Z"
     },
     "Growth": {
       "ptype": "growth",
@@ -2926,6 +2975,11 @@
         {
           "date": "2026-12-24",
           "total_value": 845.78,
+          "cash": 386.4
+        },
+        {
+          "date": "2026-12-28",
+          "total_value": 822.61,
           "cash": 386.4
         }
       ],
@@ -4397,7 +4451,7 @@
           "reason": "Month-end rebalance"
         }
       ],
-      "updated_at": "2026-12-24T20:39:43Z"
+      "updated_at": "2026-12-28T20:36:24Z"
     },
     "Defensive": {
       "ptype": "defensive",
@@ -5096,6 +5150,11 @@
         {
           "date": "2026-12-24",
           "total_value": 958.17,
+          "cash": 552.57
+        },
+        {
+          "date": "2026-12-28",
+          "total_value": 940.18,
           "cash": 552.57
         }
       ],
@@ -6226,7 +6285,7 @@
           "reason": "Month-end rebalance"
         }
       ],
-      "updated_at": "2026-12-24T20:39:43Z"
+      "updated_at": "2026-12-28T20:36:24Z"
     },
     "Balanced": {
       "ptype": "balanced",
@@ -6937,6 +6996,11 @@
         {
           "date": "2026-12-24",
           "total_value": 827.85,
+          "cash": 370.21
+        },
+        {
+          "date": "2026-12-28",
+          "total_value": 803.76,
           "cash": 370.21
         }
       ],
@@ -8342,7 +8406,7 @@
           "reason": "Month-end rebalance"
         }
       ],
-      "updated_at": "2026-12-24T20:39:43Z"
+      "updated_at": "2026-12-28T20:36:24Z"
     },
     "Self-Learning (paper)": {
       "ptype": "self_learning",
@@ -9047,6 +9111,11 @@
         {
           "date": "2026-12-24",
           "total_value": 869.65,
+          "cash": 404.57
+        },
+        {
+          "date": "2026-12-28",
+          "total_value": 838.49,
           "cash": 404.57
         }
       ],
@@ -21934,7 +22003,7 @@
           "reason": "Paper rebuild (learned weights: fundamental:0.32, technical:0.20, news:0.11, insider:0.10)"
         }
       ],
-      "updated_at": "2026-12-24T20:39:43Z"
+      "updated_at": "2026-12-28T20:36:24Z"
     }
   }
 }
