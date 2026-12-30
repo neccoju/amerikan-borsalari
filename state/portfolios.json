@@ -5,7 +5,22 @@
       "starting_capital": 1600.0,
       "cash": 1082.972555,
       "holdings": [],
-      "pending_orders": [],
+      "pending_orders": [
+        {
+          "symbol": "INSW",
+          "notional": 105.4,
+          "score": 76.3,
+          "reason": "entry(score=76)",
+          "decided_date": "2026-12-30"
+        },
+        {
+          "symbol": "PTGX",
+          "notional": 106.92,
+          "score": 73.9,
+          "reason": "entry(score=74)",
+          "decided_date": "2026-12-30"
+        }
+      ],
       "history": [
         {
           "date": "2026-06-29",
@@ -611,9 +626,14 @@
           "date": "2026-12-29",
           "total_value": 1082.97,
           "cash": 1082.97
+        },
+        {
+          "date": "2026-12-30",
+          "total_value": 1082.97,
+          "cash": 1082.97
         }
       ],
-      "last_decision_date": "2026-12-29",
+      "last_decision_date": "2026-12-30",
       "last_rebalance_date": null,
       "meta": {},
       "ledger": [
@@ -2323,7 +2343,7 @@
           "reason": "regime_risk_off_derisk"
         }
       ],
-      "updated_at": "2026-12-29T20:37:53Z"
+      "updated_at": "2026-12-30T20:37:16Z"
     },
     "Growth": {
       "ptype": "growth",
@@ -3038,6 +3058,11 @@
         {
           "date": "2026-12-29",
           "total_value": 832.96,
+          "cash": 386.4
+        },
+        {
+          "date": "2026-12-30",
+          "total_value": 818.64,
           "cash": 386.4
         }
       ],
@@ -4509,7 +4534,7 @@
           "reason": "Month-end rebalance"
         }
       ],
-      "updated_at": "2026-12-29T20:37:53Z"
+      "updated_at": "2026-12-30T20:37:16Z"
     },
     "Defensive": {
       "ptype": "defensive",
@@ -5218,6 +5243,11 @@
         {
           "date": "2026-12-29",
           "total_value": 956.19,
+          "cash": 552.57
+        },
+        {
+          "date": "2026-12-30",
+          "total_value": 928.41,
           "cash": 552.57
         }
       ],
@@ -6348,7 +6378,7 @@
           "reason": "Month-end rebalance"
         }
       ],
-      "updated_at": "2026-12-29T20:37:53Z"
+      "updated_at": "2026-12-30T20:37:16Z"
     },
     "Balanced": {
       "ptype": "balanced",
@@ -7069,6 +7099,11 @@
         {
           "date": "2026-12-29",
           "total_value": 812.63,
+          "cash": 370.21
+        },
+        {
+          "date": "2026-12-30",
+          "total_value": 797.05,
           "cash": 370.21
         }
       ],
@@ -8474,7 +8509,7 @@
           "reason": "Month-end rebalance"
         }
       ],
-      "updated_at": "2026-12-29T20:37:53Z"
+      "updated_at": "2026-12-30T20:37:16Z"
     },
     "Self-Learning (paper)": {
       "ptype": "self_learning",
@@ -9189,6 +9224,11 @@
         {
           "date": "2026-12-29",
           "total_value": 848.06,
+          "cash": 404.57
+        },
+        {
+          "date": "2026-12-30",
+          "total_value": 835.23,
           "cash": 404.57
         }
       ],
@@ -22076,7 +22116,7 @@
           "reason": "Paper rebuild (learned weights: fundamental:0.32, technical:0.20, news:0.11, insider:0.10)"
         }
       ],
-      "updated_at": "2026-12-29T20:37:53Z"
+      "updated_at": "2026-12-30T20:37:16Z"
     }
   }
 }
